@@ -1,0 +1,13 @@
+/* Extras for the staff portal (base styles come from dashboard.css) */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;border-left:4px solid var(--navy2)}
+.kpi b{display:block;font:700 1.7rem Outfit,sans-serif}.kpi small{color:var(--mut)}
+.kpi.g{border-left-color:var(--g)}.kpi.w{border-left-color:var(--warn)}.kpi.r{border-left-color:var(--bad)}
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}.tabs button{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;font:500 .88rem Inter;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--navy2);border-color:var(--navy2);color:#fff}
+.sc{width:80px;padding:6px 8px}td .btn+.btn{margin-left:6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:#eaf0fb;color:var(--navy2);font-size:.76rem;font-weight:600}
+fieldset{border:0;padding:0;margin:0}
+.ro-note{color:var(--mut);font-size:.84rem}

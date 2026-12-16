@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Staff Portal | TACAGS</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/staff.css">
+</head>
+<body data-page="profile">
+<div class="shell">
+  <aside id="side" aria-label="Main menu">
+    <div class="me">
+      <div class="avatar" style="cursor:default"><span id="avImg"></span></div>
+      <div class="em" id="meMail">Staff portal</div>
+      <div class="nm" id="meName"></div>
+      <div class="role" id="meRole"></div>
+    </div>
+    <nav id="nav"></nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="bar">
+      <button id="menu" aria-label="Open menu" aria-expanded="false">Menu</button>
+      <a class="brand" href="../index.html"><img src="../images/logo.png" alt=""><span><b>TACAGS</b><small>Staff Portal</small></span></a>
+      <div class="acts"><button id="logout" class="out">Log out</button></div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <footer>© <span id="yr"></span> TACAGS · Site by PrinceVicky Tech</footer>
+  </div>
+</div>
+<div id="modal" class="modal" role="dialog" aria-modal="true"><div class="mbox"><div id="mbody"></div><div class="mact"><button class="btn ghost" id="mclose">Close</button><button class="btn" id="mprint">Print</button></div></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../js/auth.js"></script>
+<script src="../js/staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TACAGS | News and Events</title><meta name="description" content="Latest news and events from TACAGS.">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css"></head>
+<body data-page="news">
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="images/logo.png" alt="TACAGS logo"><span>TACAGS<small>Idi Ayin, Ogun State</small></span></a>
+<button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="news.html" class="on">News</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="login.html">Portal</a></nav></div></header>
+<main>
+<div class="pg"><div class="wrap"><h1>News and events</h1><p>What is happening on campus</p></div></div>
+<section><div class="wrap">
+
+<div class="row" style="margin:0 0 20px"><input aria-label="Search news" id="nq" placeholder="Search news" style="max-width:320px"></div>
+
+<!--
+HOW TO ADD A NEWS ITEM:
+1. Copy one whole <article> block below and paste it at the TOP of the list (newest first).
+2. Change the tag, the date, the headline and the text.
+3. To add a picture, put the photo in the images folder and add this line as the
+   first line inside the article:
+   <img class="nimg" src="images/your-photo.jpg" alt="Describe the photo">
+4. To remove an item, delete its whole <article> ... </article> block.
+Tag ideas: News, Event, Notice, Sports, Academics
+-->
+<div class="grid" id="newsGrid">
+
+<article class="card b news-card">
+  <span class="tag">Notice</span>
+  <small><time datetime="2026-10-01">1 October 2026</time></small>
+  <h4>Admissions open for 2026/2027</h4>
+  <p>Parents can now submit inquiries online for JSS 1 to SSS 3.</p>
+</article>
+
+<article class="card g news-card">
+  <span class="tag">News</span>
+  <small><time datetime="">[Date]</time></small>
+  <h4>[Add a headline]</h4>
+  <p>[Sample news item. Replace with real news.]</p>
+</article>
+
+<article class="card b news-card">
+  <span class="tag">Event</span>
+  <small><time datetime="">[Date]</time></small>
+  <h4>[Add a headline]</h4>
+  <p>[Sample news item. Replace with real news.]</p>
+</article>
+
+</div>
+
+<p id="nNone" hidden>No news matches your search. Clear the search box to see all items.</p>
+
+</div></section>
+</main>
+<div id="lb" role="dialog" aria-modal="true"><div><h3 id="lbT"></h3><p id="lbP"></p><button class="btn" id="lbX">Close</button></div></div>
+<button id="top" aria-label="Back to top">↑</button>
+<footer><div class="wrap"><div class="grid"><div><h4>TACAGS</h4><p>The Apostolic Church Assembly Grammar School, Idi Ayin. Dutiful and Patriotic Compatriots.</p></div><div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="login.html">Portal login</a></li></ul></div><div><h4>Contact</h4><ul><li>Idi Ayin, Imeko Afon L.G.A, Ogun State</li><li>08032160043, 08061511460</li><li>tacags.official@gmail.com</li></ul></div></div>
+<div class="fb"><span>© <span id="yr"></span> TACAGS. All rights reserved.</span><span>Site by PrinceVicky Tech</span></div></div></footer>
+<script src="js/site.js"></script></body></html>

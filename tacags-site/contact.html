@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TACAGS | Contact</title><meta name="description" content="Address, phone, email and contact form for TACAGS, Idi Ayin.">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css"></head>
+<body data-page="contact">
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="images/logo.png" alt="TACAGS logo"><span>TACAGS<small>Idi Ayin, Ogun State</small></span></a>
+<button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="news.html">News</a><a href="gallery.html">Gallery</a><a href="contact.html" class="on">Contact</a><a href="login.html">Portal</a></nav></div></header>
+<main>
+
+<!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Contact</span>
+        <h2>Get in Touch <span class="accent">With TACAGS</span></h2>
+        <p>Have a question about admissions, academics or school life? Send us a message and we will reply as soon as we can.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="card pad contact-item">
+            <span class="icon-circle">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 6l-10 7L2 6"/><path d="M2 6h20v12H2z"/></svg>
+            </span>
+            <div>
+              <p class="label">Email</p>
+              <p class="value">tacags.official@gmail.com</p>
+            </div>
+          </div>
+          <div class="card pad contact-item">
+            <span class="icon-circle">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </span>
+            <div>
+              <p class="label">Phone</p>
+              <p class="value">08032160043</p>
+              <p class="value">08061511460</p>
+            </div>
+          </div>
+          <div class="card pad contact-item">
+            <span class="icon-circle">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <p class="label">Location</p>
+              <p class="value">Idi Ayin, Imeko Afon L.G.A, Ogun State</p>
+            </div>
+          </div>
+          <div class="socials">
+            <!-- Replace each "#" with the school's real page link -->
+            <a href="#" class="icon-btn" aria-label="Instagram">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="#" class="icon-btn" aria-label="Facebook">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="card pad contact-form" id="ctForm" novalidate>
+          <div class="form-group">
+            <label for="cn">Name</label>
+            <input type="text" id="cn" name="name" placeholder="Your full name" required>
+            <span class="err error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="ce">Email</label>
+            <input type="email" id="ce" name="email" placeholder="you@example.com" required>
+            <span class="err error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="cm">Message</label>
+            <textarea id="cm" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+            <span class="err error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div id="ctOut"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="lb" role="dialog" aria-modal="true"><div><h3 id="lbT"></h3><p id="lbP"></p><button class="btn" id="lbX">Close</button></div></div>
+<button id="top" aria-label="Back to top">↑</button>
+<footer><div class="wrap"><div class="grid"><div><h4>TACAGS</h4><p>The Apostolic Church Assembly Grammar School, Idi Ayin. Dutiful and Patriotic Compatriots.</p></div><div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="login.html">Portal login</a></li></ul></div><div><h4>Contact</h4><ul><li>Idi Ayin, Imeko Afon L.G.A, Ogun State</li><li>08032160043, 08061511460</li><li>tacags.official@gmail.com</li></ul></div></div>
+<div class="fb"><span>© <span id="yr"></span> TACAGS. All rights reserved.</span><span>Site by PrinceVicky Tech</span></div></div></footer>
+<script src="js/site.js"></script></body></html>

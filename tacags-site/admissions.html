@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TACAGS | Admissions</title><meta name="description" content="How to apply to TACAGS, entry requirements, inquiry form and application status.">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css"></head>
+<body data-page="admissions">
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="images/logo.png" alt="TACAGS logo"><span>TACAGS<small>Idi Ayin, Ogun State</small></span></a>
+<button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="academics.html">Academics</a><a href="admissions.html" class="on">Admissions</a><a href="news.html">News</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="login.html">Portal</a></nav></div></header>
+<main>
+<div class="pg"><div class="wrap"><h1>Admissions</h1><p>Apply online, then track your application</p></div></div>
+<section><div class="wrap"><div class="grid"><div class="card"><h3>How to apply</h3><ol><li>Fill in the inquiry form.</li><li>Keep your application number.</li><li>Bring the required documents to the school office.</li><li>Take the entrance assessment.</li><li>Receive your admission decision.</li></ol></div>
+<div class="card"><h3>Entry levels</h3><div class="tw"><table><tr><th>Class</th><th>Requirement</th></tr><tr><td>JSS 1</td><td>Primary school certificate</td></tr><tr><td>JSS 2–3</td><td>Transfer assessment/ Last Term Result</td></tr><tr><td>SSS 1</td><td>BECE result</td></tr></table></div><p style="font-size:.85rem;color:var(--mut)">Form Fees: #5,000</p></div></div></div></section>
+<section class="alt"><div class="wrap grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<form class="card" id="appForm" novalidate=""><h3>Admission inquiry</h3>
+<div class="f2"><div class="fg"><label for="pn">Parent or guardian name</label><input id="pn" required=""/><div class="err"></div></div><div class="fg"><label for="sn">Student name</label><input id="sn" required=""/><div class="err"></div></div></div>
+<div class="f2"><div class="fg"><label for="ph">Phone</label><input id="ph" required="" type="tel"/><div class="err"></div></div><div class="fg"><label for="em">Email</label><input id="em" required="" type="email"/><div class="err"></div></div></div>
+<div class="f2"><div class="fg"><label for="cl">Class applying for</label><select id="cl"><option>JSS 1</option><option>JSS 2</option><option>JSS 3</option><option>SSS 1</option><option>SSS 2</option><option>SSS 3</option></select></div><div class="fg"><label for="ss">Session</label><input id="ss" value="2026/2027"/></div></div>
+<div class="fg"><label for="ms">Message (optional)</label><textarea id="ms" rows="3"></textarea></div>
+<button class="btn" type="submit">Submit inquiry</button><div aria-live="polite" id="appOut"></div></form>
+<form class="card" id="stForm" novalidate=""><h3>Check application status</h3><div class="fg"><label for="aid">Application number</label><input id="aid" placeholder="TACAGS-0000"/><div class="err"></div></div><button class="btn" type="submit">Check status</button><div aria-live="polite" id="stOut"></div></form></div></section>
+</main>
+<div id="lb" role="dialog" aria-modal="true"><div><h3 id="lbT"></h3><p id="lbP"></p><button class="btn" id="lbX">Close</button></div></div>
+<button id="top" aria-label="Back to top">↑</button>
+<footer><div class="wrap"><div class="grid"><div><h4>TACAGS</h4><p>The Apostolic Church Assembly Grammar School, Idi Ayin. Dutiful and Patriotic Compatriots.</p></div><div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="login.html">Portal login</a></li></ul></div><div><h4>Contact</h4><ul><li>Idi Ayin, Imeko Afon L.G.A, Ogun State</li><li>08032160043, 08061511460</li><li>tacags.official@gmail.com</li></ul></div></div>
+<div class="fb"><span>© <span id="yr"></span> TACAGS. All rights reserved.</span><span>Site by PrinceVicky Tech</span></div></div></footer>
+<script src="js/site.js"></script></body></html>
